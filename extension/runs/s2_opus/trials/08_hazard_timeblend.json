@@ -1,0 +1,21 @@
+{
+  "candidate": "08_hazard_timeblend.py",
+  "policy_sha256": "78be7083d5ae35e37c0880aa3c8f8d7ede09e0ee5d3dacd8b15ab7f97363fe74",
+  "dev_seconds_per_call": 9.27037,
+  "development_seconds_per_call": {
+    "agent": 9.27037,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.79276,
+    "development_02": 5.62445,
+    "development_03": 6.61527,
+    "development_04": 12.4013,
+    "development_05": 4.75533,
+    "development_06": 10.44167,
+    "development_07": 7.44148,
+    "development_08": 12.94678
+  },
+  "dev_recomputed_tokens": 867393024
+}

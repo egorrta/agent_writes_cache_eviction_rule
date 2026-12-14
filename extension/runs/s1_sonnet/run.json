@@ -1,0 +1,7 @@
+{
+ "run_id": "s1_sonnet",
+ "objective": "seconds",
+ "author_model": "Claude Sonnet subagent, fresh conversation",
+ "max_submissions": 8,
+ "created": "2026-11-30"
+}

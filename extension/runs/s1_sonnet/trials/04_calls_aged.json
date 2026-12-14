@@ -1,0 +1,21 @@
+{
+  "candidate": "04_calls_aged.py",
+  "policy_sha256": "0b9e3b9f83ef0f6c9d813dd8e7f247eb0e97859261249d8c81881819ea26ffeb",
+  "dev_seconds_per_call": 9.39157,
+  "development_seconds_per_call": {
+    "agent": 9.39157,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.83422,
+    "development_02": 5.63237,
+    "development_03": 6.68728,
+    "development_04": 12.51207,
+    "development_05": 4.75547,
+    "development_06": 10.59811,
+    "development_07": 7.46272,
+    "development_08": 13.29651
+  },
+  "dev_recomputed_tokens": 844482240
+}

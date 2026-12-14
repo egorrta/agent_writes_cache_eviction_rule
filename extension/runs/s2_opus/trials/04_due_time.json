@@ -1,0 +1,21 @@
+{
+  "candidate": "04_due_time.py",
+  "policy_sha256": "7b12d357e4af616f6be78752b2a418677f4634b2ee431bcc585ee31336a41966",
+  "dev_seconds_per_call": 9.31913,
+  "development_seconds_per_call": {
+    "agent": 9.31913,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.86464,
+    "development_02": 5.64355,
+    "development_03": 6.65953,
+    "development_04": 12.47996,
+    "development_05": 4.78684,
+    "development_06": 10.46049,
+    "development_07": 7.43357,
+    "development_08": 13.03613
+  },
+  "dev_recomputed_tokens": 853588032
+}

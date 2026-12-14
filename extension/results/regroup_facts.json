@@ -1,0 +1,404 @@
+{
+ "regroupings": 50,
+ "groups": 400,
+ "fewest_tokens_among_real_rules": {
+  "agent": 50
+ },
+ "least_seconds_among_real_rules": {
+  "gds": 39,
+  "agent": 11
+ },
+ "fewest_tokens_among_runnable_rules": {
+  "agent": 42,
+  "author:t4_fable": 8
+ },
+ "least_seconds_among_runnable_rules": {
+  "author:s2_opus": 47,
+  "gds": 3
+ },
+ "head_to_head": {
+  "author:s1_sonnet": {
+   "seconds_better_than_gds": 0,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 50
+  },
+  "author:s2_opus": {
+   "seconds_better_than_gds": 47,
+   "seconds_better_than_first_rule": 50,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 50
+  },
+  "author:t1_sonnet": {
+   "seconds_better_than_gds": 0,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 50
+  },
+  "author:t2_sonnet": {
+   "seconds_better_than_gds": 0,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 50
+  },
+  "author:t3_opus": {
+   "seconds_better_than_gds": 0,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 50
+  },
+  "author:t4_fable": {
+   "seconds_better_than_gds": 1,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 8,
+   "tokens_better_than_gds": 50
+  },
+  "author:t5_haiku": {
+   "seconds_better_than_gds": 0,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 21
+  },
+  "agent": {
+   "seconds_better_than_gds": 11,
+   "seconds_better_than_first_rule": 0,
+   "tokens_better_than_first_rule": 0,
+   "tokens_better_than_gds": 50
+  }
+ },
+ "rules": {
+  "ablation:no_frequency": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 0.3801,
+   "tokens_vs_lru_p05_pct": -1.477,
+   "tokens_vs_lru_p95_pct": 2.5911,
+   "tokens_better_than_lru": 21.0,
+   "seconds_vs_lru_median_pct": -1.2286,
+   "seconds_vs_lru_p05_pct": -1.7806,
+   "seconds_vs_lru_p95_pct": -0.85,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 217.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 1.6313,
+   "published_seconds_vs_lru_pct": -0.8165,
+   "published_seconds_per_call": 11.8707,
+   "published_million_tokens": 824.5971
+  },
+  "ablation:no_recency": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 64.7714,
+   "tokens_vs_lru_p05_pct": 50.8596,
+   "tokens_vs_lru_p95_pct": 89.2407,
+   "tokens_better_than_lru": 0.0,
+   "seconds_vs_lru_median_pct": 5.6604,
+   "seconds_vs_lru_p05_pct": 3.742,
+   "seconds_vs_lru_p95_pct": 9.7809,
+   "seconds_better_than_lru": 0.0,
+   "groups_with_fewer_tokens_than_lru": 1.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 55.7327,
+   "published_seconds_vs_lru_pct": 3.979,
+   "published_seconds_per_call": 12.4446,
+   "published_million_tokens": 1263.5553
+  },
+  "ablation:no_size": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -3.9674,
+   "tokens_vs_lru_p05_pct": -5.5827,
+   "tokens_vs_lru_p95_pct": -2.1785,
+   "tokens_better_than_lru": 50.0,
+   "seconds_vs_lru_median_pct": -0.658,
+   "seconds_vs_lru_p05_pct": -1.0151,
+   "seconds_vs_lru_p95_pct": -0.2068,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 305.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": -2.3818,
+   "published_seconds_vs_lru_pct": -0.5325,
+   "published_seconds_per_call": 11.9046,
+   "published_million_tokens": 792.0367
+  },
+  "agent": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -4.4739,
+   "tokens_vs_lru_p05_pct": -6.445,
+   "tokens_vs_lru_p95_pct": -2.9416,
+   "tokens_better_than_lru": 50.0,
+   "seconds_vs_lru_median_pct": -1.6898,
+   "seconds_vs_lru_p05_pct": -2.3415,
+   "seconds_vs_lru_p95_pct": -1.291,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 324.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": -3.8333,
+   "published_seconds_vs_lru_pct": -1.5724,
+   "published_seconds_per_call": 11.7802,
+   "published_million_tokens": 780.2596
+  },
+  "author:s1_sonnet": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -0.9202,
+   "tokens_vs_lru_p05_pct": -1.9178,
+   "tokens_vs_lru_p95_pct": 0.3797,
+   "tokens_better_than_lru": 43.0,
+   "seconds_vs_lru_median_pct": -0.7188,
+   "seconds_vs_lru_p05_pct": -1.0192,
+   "seconds_vs_lru_p95_pct": -0.4549,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 245.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 0.4571,
+   "published_seconds_vs_lru_pct": -0.4145,
+   "published_seconds_per_call": 11.9188,
+   "published_million_tokens": 815.0706
+  },
+  "author:s2_opus": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -2.1146,
+   "tokens_vs_lru_p05_pct": -5.1992,
+   "tokens_vs_lru_p95_pct": 0.7832,
+   "tokens_better_than_lru": 46.0,
+   "seconds_vs_lru_median_pct": -2.4214,
+   "seconds_vs_lru_p05_pct": -3.2893,
+   "seconds_vs_lru_p95_pct": -1.7397,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 216.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": -1.0358,
+   "published_seconds_vs_lru_pct": -2.0318,
+   "published_seconds_per_call": 11.7252,
+   "published_million_tokens": 802.9575
+  },
+  "author:t1_sonnet": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -0.0529,
+   "tokens_vs_lru_p05_pct": -0.2399,
+   "tokens_vs_lru_p95_pct": 0.09,
+   "tokens_better_than_lru": 32.0,
+   "seconds_vs_lru_median_pct": -0.0181,
+   "seconds_vs_lru_p05_pct": -0.0631,
+   "seconds_vs_lru_p95_pct": 0.0025,
+   "seconds_better_than_lru": 45.0,
+   "groups_with_fewer_tokens_than_lru": 182.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 0.181,
+   "published_seconds_vs_lru_pct": 0.0106,
+   "published_seconds_per_call": 11.9697,
+   "published_million_tokens": 812.8298
+  },
+  "author:t2_sonnet": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -0.3883,
+   "tokens_vs_lru_p05_pct": -0.93,
+   "tokens_vs_lru_p95_pct": 0.3235,
+   "tokens_better_than_lru": 43.0,
+   "seconds_vs_lru_median_pct": -0.1537,
+   "seconds_vs_lru_p05_pct": -0.312,
+   "seconds_vs_lru_p95_pct": -0.0527,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 219.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 0.5848,
+   "published_seconds_vs_lru_pct": 0.0284,
+   "published_seconds_per_call": 11.9718,
+   "published_million_tokens": 816.106
+  },
+  "author:t3_opus": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -0.2892,
+   "tokens_vs_lru_p05_pct": -0.5864,
+   "tokens_vs_lru_p95_pct": 0.0046,
+   "tokens_better_than_lru": 47.0,
+   "seconds_vs_lru_median_pct": -0.0883,
+   "seconds_vs_lru_p05_pct": -0.1676,
+   "seconds_vs_lru_p95_pct": -0.0303,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 272.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": -0.1843,
+   "published_seconds_vs_lru_pct": -0.0595,
+   "published_seconds_per_call": 11.9613,
+   "published_million_tokens": 809.8664
+  },
+  "author:t4_fable": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -3.6725,
+   "tokens_vs_lru_p05_pct": -5.5279,
+   "tokens_vs_lru_p95_pct": -2.1193,
+   "tokens_better_than_lru": 50.0,
+   "seconds_vs_lru_median_pct": -1.1141,
+   "seconds_vs_lru_p05_pct": -1.6367,
+   "seconds_vs_lru_p95_pct": -0.7215,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 352.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": -3.8776,
+   "published_seconds_vs_lru_pct": -1.1772,
+   "published_seconds_per_call": 11.8275,
+   "published_million_tokens": 779.9002
+  },
+  "author:t5_haiku": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 5.8734,
+   "tokens_vs_lru_p05_pct": 1.9448,
+   "tokens_vs_lru_p95_pct": 10.5012,
+   "tokens_better_than_lru": 0.0,
+   "seconds_vs_lru_median_pct": 1.3897,
+   "seconds_vs_lru_p05_pct": 0.4305,
+   "seconds_vs_lru_p95_pct": 2.609,
+   "seconds_better_than_lru": 0.0,
+   "groups_with_fewer_tokens_than_lru": 64.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 8.3835,
+   "published_seconds_vs_lru_pct": 1.9272,
+   "published_seconds_per_call": 12.199,
+   "published_million_tokens": 879.382
+  },
+  "cost_age": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 1.0468,
+   "tokens_vs_lru_p05_pct": -0.4796,
+   "tokens_vs_lru_p95_pct": 2.5504,
+   "tokens_better_than_lru": 9.0,
+   "seconds_vs_lru_median_pct": -0.6453,
+   "seconds_vs_lru_p05_pct": -0.9067,
+   "seconds_vs_lru_p95_pct": -0.4241,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 188.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 1.8407,
+   "published_seconds_vs_lru_pct": -0.4,
+   "published_seconds_per_call": 11.9205,
+   "published_million_tokens": 826.2964
+  },
+  "foresight": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": -34.7237,
+   "tokens_vs_lru_p05_pct": -36.459,
+   "tokens_vs_lru_p95_pct": -32.2397,
+   "tokens_better_than_lru": 50.0,
+   "seconds_vs_lru_median_pct": -5.6802,
+   "seconds_vs_lru_p05_pct": -6.7061,
+   "seconds_vs_lru_p95_pct": -5.053,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 400.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": -33.8888,
+   "published_seconds_vs_lru_pct": -5.619,
+   "published_seconds_per_call": 11.2959,
+   "published_million_tokens": 536.401
+  },
+  "gds": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 6.0678,
+   "tokens_vs_lru_p05_pct": 3.0348,
+   "tokens_vs_lru_p95_pct": 8.8084,
+   "tokens_better_than_lru": 0.0,
+   "seconds_vs_lru_median_pct": -1.9364,
+   "seconds_vs_lru_p05_pct": -2.6581,
+   "seconds_vs_lru_p95_pct": -1.3049,
+   "seconds_better_than_lru": 50.0,
+   "groups_with_fewer_tokens_than_lru": 79.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 5.2176,
+   "published_seconds_vs_lru_pct": -1.9031,
+   "published_seconds_per_call": 11.7406,
+   "published_million_tokens": 853.6954
+  },
+  "largest": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 280.43,
+   "tokens_vs_lru_p05_pct": 210.0438,
+   "tokens_vs_lru_p95_pct": 330.3412,
+   "tokens_better_than_lru": 0.0,
+   "seconds_vs_lru_median_pct": 50.3734,
+   "seconds_vs_lru_p05_pct": 41.3682,
+   "seconds_vs_lru_p95_pct": 55.3439,
+   "seconds_better_than_lru": 0.0,
+   "groups_with_fewer_tokens_than_lru": 0.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 282.3655,
+   "published_seconds_vs_lru_pct": 49.9051,
+   "published_seconds_per_call": 17.9412,
+   "published_million_tokens": 3102.3663
+  },
+  "lru": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 0.0,
+   "tokens_vs_lru_p05_pct": 0.0,
+   "tokens_vs_lru_p95_pct": 0.0,
+   "tokens_better_than_lru": 0.0,
+   "seconds_vs_lru_median_pct": 0.0,
+   "seconds_vs_lru_p05_pct": 0.0,
+   "seconds_vs_lru_p95_pct": 0.0,
+   "seconds_better_than_lru": 0.0,
+   "groups_with_fewer_tokens_than_lru": 0.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 0.0,
+   "published_seconds_vs_lru_pct": 0.0,
+   "published_seconds_per_call": 11.9684,
+   "published_million_tokens": 811.3615
+  },
+  "ttl_lru": {
+   "regroupings": 50.0,
+   "tokens_vs_lru_median_pct": 28.3904,
+   "tokens_vs_lru_p05_pct": 22.0546,
+   "tokens_vs_lru_p95_pct": 33.9898,
+   "tokens_better_than_lru": 0.0,
+   "seconds_vs_lru_median_pct": 7.7342,
+   "seconds_vs_lru_p05_pct": 6.9916,
+   "seconds_vs_lru_p95_pct": 8.5348,
+   "seconds_better_than_lru": 0.0,
+   "groups_with_fewer_tokens_than_lru": 0.0,
+   "groups": 400.0,
+   "published_tokens_vs_lru_pct": 31.0643,
+   "published_seconds_vs_lru_pct": 8.21,
+   "published_seconds_per_call": 12.951,
+   "published_million_tokens": 1063.4055
+  }
+ },
+ "authors": {
+  "author:s1_sonnet": {
+   "objective": "seconds",
+   "winner": "07_size_calls.py",
+   "development_score": 9.35135,
+   "submissions": 8
+  },
+  "author:s2_opus": {
+   "objective": "seconds",
+   "winner": "08_hazard_timeblend.py",
+   "development_score": 9.27037,
+   "submissions": 8
+  },
+  "author:t1_sonnet": {
+   "objective": "tokens",
+   "winner": "04_lru_reuse.py",
+   "development_score": 842902528,
+   "submissions": 8
+  },
+  "author:t2_sonnet": {
+   "objective": "tokens",
+   "winner": "07_reuse_sub.py",
+   "development_score": 838645952,
+   "submissions": 8
+  },
+  "author:t3_opus": {
+   "objective": "tokens",
+   "winner": "08_lru_dead_subagent_late_steep.py",
+   "development_score": 840794432,
+   "submissions": 7
+  },
+  "author:t4_fable": {
+   "objective": "tokens",
+   "winner": "08_hot_stream_gate.py",
+   "development_score": 822128256,
+   "submissions": 7
+  },
+  "author:t5_haiku": {
+   "objective": "tokens",
+   "winner": "06_density_recency_attr.py",
+   "development_score": 932397952,
+   "submissions": 4
+  }
+ }
+}

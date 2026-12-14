@@ -1,0 +1,4 @@
+- 01 LRU by calls: baseline 845.5M. 02 value/size-weighted: worse. 03 LRU by seconds: equal to 01.
+- 04 gap-aware: much worse (981.7M).
+- 05 LRU scaled by (1.5 - reuse_fraction): 842.5M, small gain; 06-08 vary reuse strength, subagent and call-count terms.
+- Results: 06 (stronger reuse weight) 852.3M worse; 07 (05 plus subagent x1.3 age penalty) 838.6M best; 08 (call-count discount) 850.7M worse.

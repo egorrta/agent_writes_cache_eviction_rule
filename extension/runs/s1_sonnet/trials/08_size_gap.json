@@ -1,0 +1,21 @@
+{
+  "candidate": "08_size_gap.py",
+  "policy_sha256": "64a9c09d136116fa0b8945cd76fe47551b7f0330f68ff16b21f0eab73b5b4bd0",
+  "dev_seconds_per_call": 9.41128,
+  "development_seconds_per_call": {
+    "agent": 9.41128,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.82424,
+    "development_02": 5.64814,
+    "development_03": 6.6957,
+    "development_04": 12.49122,
+    "development_05": 4.76385,
+    "development_06": 10.66963,
+    "development_07": 7.51888,
+    "development_08": 13.32384
+  },
+  "dev_recomputed_tokens": 892609216
+}

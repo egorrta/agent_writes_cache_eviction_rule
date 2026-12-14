@@ -1,0 +1,21 @@
+{
+  "candidate": "03_density_recency.py",
+  "policy_sha256": "8b78674128d9f34152ceeff429d77ea685ba0de4288c6849153ab8a6afc15ee1",
+  "dev_seconds_per_call": 9.30494,
+  "development_seconds_per_call": {
+    "agent": 9.30494,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.8143,
+    "development_02": 5.63289,
+    "development_03": 6.62582,
+    "development_04": 12.43988,
+    "development_05": 4.73564,
+    "development_06": 10.46416,
+    "development_07": 7.44185,
+    "development_08": 13.0772
+  },
+  "dev_recomputed_tokens": 862926336
+}

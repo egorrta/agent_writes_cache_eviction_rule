@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+# one file per (regrouping, rule), merged into extension/results/regroup_scores.csv.gz
+extension/results/regroup_parts/
+# a local NeuSim checkout, only needed for timing/chip_times.py
+/NeuSim/

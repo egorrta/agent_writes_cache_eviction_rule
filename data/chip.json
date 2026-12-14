@@ -1,0 +1,12 @@
+{
+  "preset": "NeuSim TPU v6p",
+  "model": "llama3-8b",
+  "hbm_GiB": 192.0,
+  "weights_GiB": 13.0,
+  "workspace_GiB": 8.0,
+  "kv_GiB": 171.0,
+  "kv_budget_tokens": 1400832,
+  "kv_bytes_per_token": 131072,
+  "bandwidth_GBps": 7945.6894976,
+  "block_tokens": 64
+}

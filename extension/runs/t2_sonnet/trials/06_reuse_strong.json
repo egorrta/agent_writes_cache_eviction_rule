@@ -1,0 +1,42 @@
+{
+  "candidate": "06_reuse_strong.py",
+  "policy_sha256": "9263db2faa9c559e9c048cd89c61b49d01b4f8a4a872cfe6437a47e79bf4cd00",
+  "dev_recomputed_tokens": 852341376,
+  "development_totals": {
+    "agent": 852341376,
+    "lru": 845520704,
+    "gds": 901922432
+  },
+  "development_groups": {
+    "development_01": 30950400,
+    "development_02": 40799424,
+    "development_03": 31740928,
+    "development_04": 226139328,
+    "development_05": 26531712,
+    "development_06": 228421248,
+    "development_07": 27227136,
+    "development_08": 240531200
+  },
+  "protocol": {
+    "requests_sha256": "c6f8e8d9d615e3341b896fa7555b84e2df0728afd84794c5312e21965821abc5",
+    "manifest_sha256": "02aec3aeb82182f45d45a94cc4236250f0594b81e369c596da5208f5a56f1965",
+    "neusim_commit": "72056f1e173538a64ff36fa987c1eb1112a670d7",
+    "hardware": {
+      "preset": "NeuSim TPU v6p",
+      "model": "llama3-8b",
+      "hbm_GiB": 192.0,
+      "weights_GiB": 13.0,
+      "workspace_GiB": 8.0,
+      "kv_GiB": 171.0,
+      "kv_budget_tokens": 1400832,
+      "kv_bytes_per_token": 131072,
+      "bandwidth_GBps": 7945.6894976,
+      "block_tokens": 64
+    },
+    "replay_sha256": "e40dce46c20c60fce3ca76733a67544ca04621651f6568e033af85e18c0d206c",
+    "workload_sha256": "236e1028f39d5af8ff8e2ef0f09f45a230f42c920af3283c6f9dc6b55aca317d",
+    "cost_calls_sha256": "2baf48bf9b7f703fd95f65e89d71e0819b42fd59ef68e33f38ecdc5b00a73d1c",
+    "cost_model_sha256": "01f6838c35abacf6c07c2e10328b28555b513dc77c3820c56e0585b303b5052f",
+    "neusim_backend_sha256": "ab5db98b8d2d8bf5cb301c8de9fff0027f80671a6bb647464d908d50611ef642"
+  }
+}

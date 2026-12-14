@@ -1,0 +1,7 @@
+{
+ "run_id": "t3_opus",
+ "objective": "tokens",
+ "author_model": "Claude Opus subagent, fresh conversation",
+ "max_submissions": 8,
+ "created": "2026-11-30"
+}

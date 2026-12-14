@@ -1,0 +1,21 @@
+{
+  "candidate": "02_hazard_density.py",
+  "policy_sha256": "13f8ec601299459ccf664310e36776dc36a8e39c276f1053c10abfb42e64847d",
+  "dev_seconds_per_call": 9.28057,
+  "development_seconds_per_call": {
+    "agent": 9.28057,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.83308,
+    "development_02": 5.62131,
+    "development_03": 6.63456,
+    "development_04": 12.40848,
+    "development_05": 4.75394,
+    "development_06": 10.4413,
+    "development_07": 7.43284,
+    "development_08": 12.97671
+  },
+  "dev_recomputed_tokens": 843579584
+}

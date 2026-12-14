@@ -1,0 +1,21 @@
+{
+  "candidate": "06_hazard_subsplit.py",
+  "policy_sha256": "3f9e8a137dd84f65e55b25afb681db79d15045bf47e28d0ca1a75e30cb278e88",
+  "dev_seconds_per_call": 9.27073,
+  "development_seconds_per_call": {
+    "agent": 9.27073,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.85741,
+    "development_02": 5.60849,
+    "development_03": 6.61769,
+    "development_04": 12.377,
+    "development_05": 4.76412,
+    "development_06": 10.44313,
+    "development_07": 7.45135,
+    "development_08": 12.94554
+  },
+  "dev_recomputed_tokens": 867610688
+}

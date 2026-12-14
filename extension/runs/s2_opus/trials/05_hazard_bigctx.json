@@ -1,0 +1,21 @@
+{
+  "candidate": "05_hazard_bigctx.py",
+  "policy_sha256": "7ef08f6e3cfd73ada7826a9ec8ddbd0531c26359ea0ff67e684f94e0509c085f",
+  "dev_seconds_per_call": 9.27692,
+  "development_seconds_per_call": {
+    "agent": 9.27692,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.83783,
+    "development_02": 5.62178,
+    "development_03": 6.63521,
+    "development_04": 12.4012,
+    "development_05": 4.75645,
+    "development_06": 10.42304,
+    "development_07": 7.4388,
+    "development_08": 12.97727
+  },
+  "dev_recomputed_tokens": 849478528
+}

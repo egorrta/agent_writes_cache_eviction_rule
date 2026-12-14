@@ -1,0 +1,21 @@
+{
+  "candidate": "01_lru.py",
+  "policy_sha256": "83999871183907114e74255c6c75f4f693e821eaf4a8f29a5a8395fd8bf0a102",
+  "dev_seconds_per_call": 9.39835,
+  "development_seconds_per_call": {
+    "agent": 9.39835,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.83136,
+    "development_02": 5.63463,
+    "development_03": 6.71227,
+    "development_04": 12.51386,
+    "development_05": 4.75723,
+    "development_06": 10.59005,
+    "development_07": 7.45435,
+    "development_08": 13.33247
+  },
+  "dev_recomputed_tokens": 845520704
+}

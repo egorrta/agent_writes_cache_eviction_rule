@@ -1,0 +1,21 @@
+{
+  "candidate": "02_reuse_size.py",
+  "policy_sha256": "9809daf9eb7e6bf23f967f05bfe259991fdfd5bbbf18b2809e7f449b02ce2861",
+  "dev_seconds_per_call": 9.54364,
+  "development_seconds_per_call": {
+    "agent": 9.54364,
+    "lru": 9.39835,
+    "gds": 9.26167
+  },
+  "development_groups_seconds_per_call": {
+    "development_01": 5.95012,
+    "development_02": 5.86111,
+    "development_03": 6.86091,
+    "development_04": 12.61757,
+    "development_05": 4.94983,
+    "development_06": 10.74146,
+    "development_07": 7.71339,
+    "development_08": 13.4084
+  },
+  "dev_recomputed_tokens": 1051188864
+}
